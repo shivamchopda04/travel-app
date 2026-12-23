@@ -1,0 +1,40 @@
+{
+ "header": {
+  "brand": "ACET Travels",
+  "home": "Home",
+  "trip": "My trip",
+  "language": "Language",
+  "theme": "Theme",
+  "system": "System",
+  "light": "Light",
+  "dark": "Dark"
+ },
+ "search": {
+  "title": "Search hotels",
+  "city": "City",
+  "date": "Check-in",
+  "nights": "Nights",
+  "submit": "Search",
+  "none": "No hotels found in this city."
+ },
+ "hotel": {
+  "name": "Goa Resort",
+  "perNight": "{price} per night",
+  "book": "Book Goa",
+  "nightsCount": "{count, plural, one {# night} other {# nights}}"
+ },
+ "summary": {
+  "title": "Booking summary",
+  "checkin": "Check-in: {date}",
+  "stay": "Stay: {count, plural, one {# night} other {# nights}}",
+  "total": "Total: {price}",
+  "live": "Live price",
+  "unavailable": "Live price unavailable. Showing the last saved price."
+ },
+ "trip": {
+  "title": "Your itinerary",
+  "day": "Day 1: {date}",
+  "plan": "Arrive in Goa and visit the beach.",
+  "offline": "Saved for offline reading."
+ }
+}
